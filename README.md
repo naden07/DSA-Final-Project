@@ -139,5 +139,5 @@ and behaves the same on Windows, macOS and Linux.
 | Indexing & Ranking Lead | _Ballesteros, Clarisse_ |
 | Autocomplete & Autocorrect Lead | _Florentino, Ivan_ |
 | GUI Developer | _Mirasol, Naden Aurel_ |
-| Documentation & Testing Lead | _Ramos, Jelaine Ashley_ |
-| Member | _Sano, Rhian Cassie_ |
+| Integration & Deployment Lead | _Ramos, Jelaine Ashley_ |
+| Documentation & Testing Lead | _Sano, Rhian Cassie_ |
