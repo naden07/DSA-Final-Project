@@ -136,8 +136,8 @@ and behaves the same on Windows, macOS and Linux.
 
 | Role | Member |
 | :-- | :-- |
-| Indexing & Ranking Lead | _name_ |
-| Autocomplete & Autocorrect Lead | _name_ |
-| GUI Developer | _name_ |
-| Documentation & Testing Lead | _name_ |
-| Member | _name_ |
+| Indexing & Ranking Lead | _Ballesteros, Clarisse_ |
+| Autocomplete & Autocorrect Lead | _Florentino, Ivan_ |
+| GUI Developer | _Mirasol, Naden Aurel_ |
+| Documentation & Testing Lead | _Ramos, Jelaine Ashley_ |
+| Member | _Sano, Rhian Cassie_ |
